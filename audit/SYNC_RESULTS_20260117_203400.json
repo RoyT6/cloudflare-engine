@@ -1,0 +1,94 @@
+{
+  "timestamp": "2026-01-17T20:33:20.877654",
+  "mode": "full_sync",
+  "files_synced": [
+    "BFD_V22.02.parquet",
+    "BFD_Star_Schema_V22.02.parquet"
+  ],
+  "files_skipped": [],
+  "files_failed": [],
+  "components": {
+    "found": [
+      "master_studios_production_companies.json",
+      "country_viewership_weights_2025.json",
+      "platform_allocation_weights.json",
+      "platform_canonical_mapping.json",
+      "cranberry genre decay table.json",
+      "genre_performance_2025.json",
+      "streaming_financial_data_Q4_2025.json",
+      "streaming_lookup_global.json",
+      "streaming_lookup_us.json",
+      "streaming_lookup_gb.json",
+      "worlds_streaming_platforms_by_country.json",
+      "api_countries.json"
+    ],
+    "missing": [],
+    "checksums": {
+      "master_studios_production_companies.json": "2053e6b767b45f504adca538da74451c",
+      "country_viewership_weights_2025.json": "969833a1b353b62b3974c5d73f7a1a50",
+      "platform_allocation_weights.json": "eac64eec62df071fb3ca80b3d1116d2f",
+      "platform_canonical_mapping.json": "7ee95fac227e5f3949be43505757524e",
+      "cranberry genre decay table.json": "26f99bd41ef44139962c6c8baf31a82b",
+      "genre_performance_2025.json": "8596a5a5a00eec1646dd208996354f7a",
+      "streaming_financial_data_Q4_2025.json": "df5115cc82b3fb02094ebb86e4f6c69d",
+      "streaming_lookup_global.json": "69ac2fe9c64cc0e755ebef7ef1b170f0",
+      "streaming_lookup_us.json": "e9bf03ea39abdb3839c17d8d0d5e0048",
+      "streaming_lookup_gb.json": "95a3544045cae628bac9fc79febe94d5",
+      "worlds_streaming_platforms_by_country.json": "63fd8f548e0dd396c3a30423339c41ba",
+      "api_countries.json": "8c9995d0bd191d7f1d94ae8bd3695bdf"
+    }
+  },
+  "proof_of_work": {
+    "hash": "000076053154f125df04dddc1bc768dcc7c130ba9d3b56f11d82306d47d902aa",
+    "nonce": 12304,
+    "verified": true
+  },
+  "verification": {
+    "BFD (root)": {
+      "exists": true,
+      "path": "C:\\Users\\RoyT6\\Downloads\\BFD_V22.02.parquet",
+      "md5": "fcc431ab7e3b1902bca351a5cdb444b5",
+      "size": 4548807785
+    },
+    "BFD (cloudflare)": {
+      "exists": true,
+      "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\data\\BFD_V22.02.parquet",
+      "md5": "fcc431ab7e3b1902bca351a5cdb444b5",
+      "size": 4548807785
+    },
+    "Star (root)": {
+      "exists": true,
+      "path": "C:\\Users\\RoyT6\\Downloads\\BFD_Star_Schema_V22.02.parquet",
+      "md5": "8678c30a2d5f7e0e9ddf361521986a3d",
+      "size": 269293034
+    },
+    "Star (cloudflare)": {
+      "exists": true,
+      "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\data\\BFD_Star_Schema_V22.02.parquet",
+      "md5": "8678c30a2d5f7e0e9ddf361521986a3d",
+      "size": 269293034
+    },
+    "Worker": {
+      "exists": true,
+      "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\worker\\worker.js",
+      "md5": "18fd50d9403e9a7dae40d2403eaefcbf",
+      "size": 8203
+    },
+    "Wrangler": {
+      "exists": true,
+      "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\worker\\wrangler.toml",
+      "md5": "1aa931345720a57f0b6b82e5ae0f3cdd",
+      "size": 673
+    },
+    "Schema": {
+      "exists": true,
+      "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\schema\\SCHEMA_V22.00.json",
+      "md5": "c5fb479bd1a40a9b30755f30be3315df",
+      "size": 89538
+    }
+  },
+  "trust_chain": {
+    "valid": true,
+    "blocks": 8
+  }
+}

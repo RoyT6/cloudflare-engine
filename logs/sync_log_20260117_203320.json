@@ -1,0 +1,319 @@
+{
+  "start_time": "2026-01-17T20:33:20.877581",
+  "end_time": "2026-01-17T20:34:00.193017",
+  "total_entries": 34,
+  "entries": [
+    {
+      "timestamp": "2026-01-17T20:33:20.895387",
+      "elapsed_ms": 17,
+      "action": "Proof of Work",
+      "status": "COMPLETE",
+      "details": {
+        "hash": "000076053154f125df04dddc1bc768dcc7c130ba9d3b56f11d82306d47d902aa",
+        "nonce": 12304
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895542",
+      "elapsed_ms": 17,
+      "action": "Check data/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895576",
+      "elapsed_ms": 17,
+      "action": "Check components/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895602",
+      "elapsed_ms": 18,
+      "action": "Check schema/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895624",
+      "elapsed_ms": 18,
+      "action": "Check worker/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895645",
+      "elapsed_ms": 18,
+      "action": "Check scripts/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895666",
+      "elapsed_ms": 18,
+      "action": "Check replit/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895689",
+      "elapsed_ms": 18,
+      "action": "Check api/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895710",
+      "elapsed_ms": 18,
+      "action": "Check docs/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895732",
+      "elapsed_ms": 18,
+      "action": "Check audit/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:20.895753",
+      "elapsed_ms": 18,
+      "action": "Check logs/",
+      "status": "EXISTS",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-01-17T20:33:33.899618",
+      "elapsed_ms": 13022,
+      "action": "Copy BFD_V22.02.parquet",
+      "status": "START",
+      "details": {
+        "size_mb": 4338.081154823303,
+        "source_md5": "fcc431ab7e3b1902bca351a5cdb444b5"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:43.299134",
+      "elapsed_ms": 22421,
+      "action": "Copy BFD_V22.02.parquet",
+      "status": "SUCCESS",
+      "details": {
+        "md5": "fcc431ab7e3b1902bca351a5cdb444b5",
+        "size_bytes": 4548807785
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.095696",
+      "elapsed_ms": 23218,
+      "action": "Copy BFD_Star_Schema_V22.02.parquet",
+      "status": "START",
+      "details": {
+        "size_mb": 256.81785011291504,
+        "source_md5": "8678c30a2d5f7e0e9ddf361521986a3d"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.821722",
+      "elapsed_ms": 23944,
+      "action": "Copy BFD_Star_Schema_V22.02.parquet",
+      "status": "SUCCESS",
+      "details": {
+        "md5": "8678c30a2d5f7e0e9ddf361521986a3d",
+        "size_bytes": 269293034
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.822278",
+      "elapsed_ms": 23944,
+      "action": "Component master_studios_production_companies.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "2053e6b767b45f504adca538da74451c"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.822543",
+      "elapsed_ms": 23944,
+      "action": "Component country_viewership_weights_2025.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "969833a1b353b62b3974c5d73f7a1a50"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.822814",
+      "elapsed_ms": 23945,
+      "action": "Component platform_allocation_weights.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "eac64eec62df071fb3ca80b3d1116d2f"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.823088",
+      "elapsed_ms": 23945,
+      "action": "Component platform_canonical_mapping.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "7ee95fac227e5f3949be43505757524e"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.823326",
+      "elapsed_ms": 23945,
+      "action": "Component cranberry genre decay table.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "26f99bd41ef44139962c6c8baf31a82b"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.823556",
+      "elapsed_ms": 23945,
+      "action": "Component genre_performance_2025.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "8596a5a5a00eec1646dd208996354f7a"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.823794",
+      "elapsed_ms": 23946,
+      "action": "Component streaming_financial_data_Q4_2025.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "df5115cc82b3fb02094ebb86e4f6c69d"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.826804",
+      "elapsed_ms": 23949,
+      "action": "Component streaming_lookup_global.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "69ac2fe9c64cc0e755ebef7ef1b170f0"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.827800",
+      "elapsed_ms": 23950,
+      "action": "Component streaming_lookup_us.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "e9bf03ea39abdb3839c17d8d0d5e0048"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.828472",
+      "elapsed_ms": 23950,
+      "action": "Component streaming_lookup_gb.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "95a3544045cae628bac9fc79febe94d5"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.828762",
+      "elapsed_ms": 23951,
+      "action": "Component worlds_streaming_platforms_by_country.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "63fd8f548e0dd396c3a30423339c41ba"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:44.836413",
+      "elapsed_ms": 23958,
+      "action": "Component api_countries.json",
+      "status": "FOUND",
+      "details": {
+        "md5": "8c9995d0bd191d7f1d94ae8bd3695bdf"
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:52.009200",
+      "elapsed_ms": 31131,
+      "action": "Verify BFD (root)",
+      "status": "OK",
+      "details": {
+        "exists": true,
+        "path": "C:\\Users\\RoyT6\\Downloads\\BFD_V22.02.parquet",
+        "md5": "fcc431ab7e3b1902bca351a5cdb444b5",
+        "size": 4548807785
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:59.328575",
+      "elapsed_ms": 38451,
+      "action": "Verify BFD (cloudflare)",
+      "status": "OK",
+      "details": {
+        "exists": true,
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\data\\BFD_V22.02.parquet",
+        "md5": "fcc431ab7e3b1902bca351a5cdb444b5",
+        "size": 4548807785
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:33:59.761811",
+      "elapsed_ms": 38884,
+      "action": "Verify Star (root)",
+      "status": "OK",
+      "details": {
+        "exists": true,
+        "path": "C:\\Users\\RoyT6\\Downloads\\BFD_Star_Schema_V22.02.parquet",
+        "md5": "8678c30a2d5f7e0e9ddf361521986a3d",
+        "size": 269293034
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:34:00.191325",
+      "elapsed_ms": 39313,
+      "action": "Verify Star (cloudflare)",
+      "status": "OK",
+      "details": {
+        "exists": true,
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\data\\BFD_Star_Schema_V22.02.parquet",
+        "md5": "8678c30a2d5f7e0e9ddf361521986a3d",
+        "size": 269293034
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:34:00.191712",
+      "elapsed_ms": 39314,
+      "action": "Verify Worker",
+      "status": "OK",
+      "details": {
+        "exists": true,
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\worker\\worker.js",
+        "md5": "18fd50d9403e9a7dae40d2403eaefcbf",
+        "size": 8203
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:34:00.191955",
+      "elapsed_ms": 39314,
+      "action": "Verify Wrangler",
+      "status": "OK",
+      "details": {
+        "exists": true,
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\worker\\wrangler.toml",
+        "md5": "1aa931345720a57f0b6b82e5ae0f3cdd",
+        "size": 673
+      }
+    },
+    {
+      "timestamp": "2026-01-17T20:34:00.192332",
+      "elapsed_ms": 39314,
+      "action": "Verify Schema",
+      "status": "OK",
+      "details": {
+        "exists": true,
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\schema\\SCHEMA_V22.00.json",
+        "md5": "c5fb479bd1a40a9b30755f30be3315df",
+        "size": 89538
+      }
+    }
+  ]
+}

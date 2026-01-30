@@ -1,0 +1,33 @@
+# ViewerDBX Cloudflare Worker Configuration
+# Deploy with: wrangler deploy
+
+name = "viewerdbx-api"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# Account ID (from your R2 endpoint)
+account_id = "410d8a36762e8080b6e63e29382c460b"
+
+# Enable workers.dev subdomain
+workers_dev = true
+
+# R2 Bucket Binding
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "viewerdbx-data"
+
+# Environment Variables
+[vars]
+ENVIRONMENT = "production"
+API_VERSION = "22.02"
+CACHE_TTL = "3600"
+
+# Custom Domain (optional - configure in Cloudflare dashboard)
+# routes = [
+#   { pattern = "api.viewerdbx.com/*", zone_name = "viewerdbx.com" }
+# ]
+
+# Development settings
+[dev]
+port = 8787
+local_protocol = "http"

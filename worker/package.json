@@ -1,0 +1,26 @@
+{
+  "name": "viewerdbx-worker",
+  "version": "22.02.0",
+  "description": "ViewerDBX Cloudflare Worker - R2 API Gateway",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "test": "wrangler dev --test-scheduled"
+  },
+  "keywords": [
+    "cloudflare",
+    "worker",
+    "r2",
+    "viewerdbx",
+    "streaming",
+    "analytics"
+  ],
+  "author": "ViewerDBX",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-01-17T20:34:15.385986",
+    "action": "GENESIS",
+    "data": {
+      "platform": "ViewerDBX",
+      "version": "22.02",
+      "audit_type": "integrity_validation"
+    },
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "8fdee11c2a1fbfedb54170c8b347e5d07f867c92b44ee56f38e6170c468d591d"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-01-17T20:34:15.399933",
+    "action": "POW_COMPLETE",
+    "data": {
+      "hash": "0000fcfe3bed688f032b2298c68c2d7e7e9170987d79f420174e7d00a2e0baa3",
+      "nonce": 9059,
+      "difficulty": 4
+    },
+    "previous_hash": "8fdee11c2a1fbfedb54170c8b347e5d07f867c92b44ee56f38e6170c468d591d",
+    "hash": "4dd5add20e31b6aba60ab130a865f2d4375422c74d93eb1c9918c88a88998b6e"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-01-17T20:34:15.400238",
+    "action": "DIRS_VALIDATED",
+    "data": {
+      "valid": true,
+      "missing_count": 0
+    },
+    "previous_hash": "4dd5add20e31b6aba60ab130a865f2d4375422c74d93eb1c9918c88a88998b6e",
+    "hash": "00473d05c44132aa1ebd99049f7d57cfe4df3f40b6fd08d8d3b724a9151b1ba6"
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-01-17T20:34:35.813261",
+    "action": "FILES_VALIDATED",
+    "data": {
+      "found": 14,
+      "missing": 0,
+      "files": [
+        "BFD_V22.02.parquet",
+        "BFD_Star_Schema_V22.02.parquet",
+        "CF_BFD_V22.02.parquet",
+        "CF_Star_Schema_V22.02.parquet",
+        "CF_Sample_10K.parquet",
+        "studios_json",
+        "countries_json",
+        "platforms_json",
+        "decay_json",
+        "schema_v22",
+        "worker_js",
+        "wrangler_toml",
+        "deployment_md",
+        "readme_md"
+      ]
+    },
+    "previous_hash": "00473d05c44132aa1ebd99049f7d57cfe4df3f40b6fd08d8d3b724a9151b1ba6",
+    "hash": "550d89ffcc2e35e6ca8378866bf6ece8485bc43447db3aba1397d1c3a1a6096b"
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-01-17T20:35:04.681605",
+    "action": "DATA_CONSISTENCY",
+    "data": {
+      "all_match": true,
+      "comparisons": [
+        "BFD_V22.02",
+        "Star_Schema_V22.02"
+      ]
+    },
+    "previous_hash": "550d89ffcc2e35e6ca8378866bf6ece8485bc43447db3aba1397d1c3a1a6096b",
+    "hash": "4425ec8c3d6f06a64724cfef162110bf8ed11c30ce4dff55fab7e68657c334da"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-01-17T20:35:19.265010",
+    "action": "CLOUDFLARE_HASH",
+    "data": {
+      "directory": "C:\\Users\\RoyT6\\Downloads\\Cloudflare",
+      "hash": "2d83662dee9a5550c543e75335c762e3fc2d8614876691a5a0600d74e4c9e66b"
+    },
+    "previous_hash": "4425ec8c3d6f06a64724cfef162110bf8ed11c30ce4dff55fab7e68657c334da",
+    "hash": "d7b9b83d55432619a6f0d4c20fbd45bbe874cbee98a2b6be4cd9a6b1701282f5"
+  }
+]

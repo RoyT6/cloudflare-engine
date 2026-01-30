@@ -1,0 +1,2 @@
+data/*.parquet
+worker/node_modules/

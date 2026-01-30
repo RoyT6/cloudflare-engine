@@ -1,0 +1,243 @@
+{
+  "timestamp": "2026-01-17T20:34:15.386080",
+  "version": "22.02",
+  "pow_difficulty": 4,
+  "proof_of_work": {
+    "data": "ViewerDBX_Audit_2026-01-17T20:34:15.386085",
+    "hash": "0000fcfe3bed688f032b2298c68c2d7e7e9170987d79f420174e7d00a2e0baa3",
+    "nonce": 9059,
+    "time_seconds": 0.013802528381347656,
+    "verified": true
+  },
+  "directory_structure": {
+    "valid": true,
+    "missing": [],
+    "required": [
+      "Cloudflare/data",
+      "Cloudflare/components",
+      "Cloudflare/schema",
+      "Cloudflare/worker",
+      "Cloudflare/scripts",
+      "Cloudflare/replit",
+      "Cloudflare/api",
+      "Cloudflare/docs",
+      "Cloudflare/audit"
+    ]
+  },
+  "critical_files": {
+    "checksums": {
+      "BFD_V22.02.parquet": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\BFD_V22.02.parquet",
+        "md5": "fcc431ab7e3b1902bca351a5cdb444b5",
+        "sha256": "03a165f421f99abd084c415dabb776adb2ff180fdf33a864ff2c382a7a7970af",
+        "size": 4548807785,
+        "modified": "2026-01-17T20:29:52.687329"
+      },
+      "BFD_Star_Schema_V22.02.parquet": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\BFD_Star_Schema_V22.02.parquet",
+        "md5": "8678c30a2d5f7e0e9ddf361521986a3d",
+        "sha256": "a2d7b2d3239b3ffa93d68518a47d716dd1010a3bdf673b8b223a498061e7bd8d",
+        "size": 269293034,
+        "modified": "2026-01-17T20:32:07.939332"
+      },
+      "CF_BFD_V22.02.parquet": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\data\\BFD_V22.02.parquet",
+        "md5": "fcc431ab7e3b1902bca351a5cdb444b5",
+        "sha256": "03a165f421f99abd084c415dabb776adb2ff180fdf33a864ff2c382a7a7970af",
+        "size": 4548807785,
+        "modified": "2026-01-17T20:29:52.687329"
+      },
+      "CF_Star_Schema_V22.02.parquet": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\data\\BFD_Star_Schema_V22.02.parquet",
+        "md5": "8678c30a2d5f7e0e9ddf361521986a3d",
+        "sha256": "a2d7b2d3239b3ffa93d68518a47d716dd1010a3bdf673b8b223a498061e7bd8d",
+        "size": 269293034,
+        "modified": "2026-01-17T20:32:07.939332"
+      },
+      "CF_Sample_10K.parquet": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\data\\BFD_SAMPLE_10K.parquet",
+        "md5": "ab53361788887078baa3d243ef08d4fe",
+        "sha256": "d705f08c4f353d85c4a95a2c7a7f786e8c0cb919df439fef21744212f587a602",
+        "size": 390293,
+        "modified": "2026-01-16T18:31:20.418049"
+      },
+      "studios_json": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\components\\master_studios_production_companies.json",
+        "md5": "2053e6b767b45f504adca538da74451c",
+        "sha256": "9b2a6bc8de5afa3babc7643e5edcaa85e0a9c138de5fa2a7016b969e3c9d59a3",
+        "size": 37519,
+        "modified": "2026-01-16T14:52:58.364664"
+      },
+      "countries_json": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\components\\country_viewership_weights_2025.json",
+        "md5": "969833a1b353b62b3974c5d73f7a1a50",
+        "sha256": "ec89dd83c19b1ad051498a744186575516031571b2c717bf55a0833e6c6c32c4",
+        "size": 8083,
+        "modified": "2026-01-16T14:52:56.585042"
+      },
+      "platforms_json": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\components\\platform_allocation_weights.json",
+        "md5": "eac64eec62df071fb3ca80b3d1116d2f",
+        "sha256": "7333ab0b50cd79a4975e294f0f1f3d24de9161450a76b998f0b64d61a0b1a53d",
+        "size": 31871,
+        "modified": "2026-01-16T14:52:58.418162"
+      },
+      "decay_json": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\components\\cranberry genre decay table.json",
+        "md5": "26f99bd41ef44139962c6c8baf31a82b",
+        "sha256": "277633130aa37d8e0e697609121df06591911ec7333dc9f56e9a26ddee4f3168",
+        "size": 4483,
+        "modified": "2026-01-16T14:52:56.596538"
+      },
+      "schema_v22": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\schema\\SCHEMA_V22.00.json",
+        "md5": "c5fb479bd1a40a9b30755f30be3315df",
+        "sha256": "0d6372450bb851154e7942a5084524c632af4d53ed1fe49c45872b897b8f99c0",
+        "size": 89538,
+        "modified": "2026-01-17T10:49:30.311002"
+      },
+      "worker_js": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\worker\\worker.js",
+        "md5": "18fd50d9403e9a7dae40d2403eaefcbf",
+        "sha256": "cf3326c6ca0f6abe260c28fca36e24dce662e485cf0a14a964221c3f9806e4cf",
+        "size": 8203,
+        "modified": "2026-01-17T20:25:38.052562"
+      },
+      "wrangler_toml": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\worker\\wrangler.toml",
+        "md5": "1aa931345720a57f0b6b82e5ae0f3cdd",
+        "sha256": "948fd33322dc99a6d8d0edf4a16de57d9c228e5c603e390b2545dc28225e7bf7",
+        "size": 673,
+        "modified": "2026-01-17T20:25:36.457205"
+      },
+      "deployment_md": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\DEPLOYMENT.md",
+        "md5": "86634de1c61ae8b2471b3474ee6eed75",
+        "sha256": "b932b98facda4384f2b2c1f40bf03e650f8e2f048ca7bc0eb8413790420d47ee",
+        "size": 11341,
+        "modified": "2026-01-17T20:28:58.054450"
+      },
+      "readme_md": {
+        "path": "C:\\Users\\RoyT6\\Downloads\\Cloudflare\\README.md",
+        "md5": "f8b3103303030b38fb22f8777acada23",
+        "sha256": "c50564881dd4b3cfedbbfa5c498c348620d4739329890923939b36e9ecb0c112",
+        "size": 7211,
+        "modified": "2026-01-17T16:59:42.569758"
+      }
+    },
+    "missing": [],
+    "total_expected": 14,
+    "total_found": 14
+  },
+  "data_consistency": {
+    "all_match": true,
+    "comparisons": {
+      "BFD_V22.02": {
+        "match": true,
+        "root_md5": "fcc431ab7e3b1902bca351a5cdb444b5",
+        "cloudflare_md5": "fcc431ab7e3b1902bca351a5cdb444b5"
+      },
+      "Star_Schema_V22.02": {
+        "match": true,
+        "root_md5": "8678c30a2d5f7e0e9ddf361521986a3d",
+        "cloudflare_md5": "8678c30a2d5f7e0e9ddf361521986a3d"
+      }
+    }
+  },
+  "cloudflare_hash": "2d83662dee9a5550c543e75335c762e3fc2d8614876691a5a0600d74e4c9e66b",
+  "trust_chain": {
+    "valid": true,
+    "blocks": 6,
+    "error": null,
+    "chain": [
+      {
+        "index": 0,
+        "timestamp": "2026-01-17T20:34:15.385986",
+        "action": "GENESIS",
+        "data": {
+          "platform": "ViewerDBX",
+          "version": "22.02",
+          "audit_type": "integrity_validation"
+        },
+        "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "8fdee11c2a1fbfedb54170c8b347e5d07f867c92b44ee56f38e6170c468d591d"
+      },
+      {
+        "index": 1,
+        "timestamp": "2026-01-17T20:34:15.399933",
+        "action": "POW_COMPLETE",
+        "data": {
+          "hash": "0000fcfe3bed688f032b2298c68c2d7e7e9170987d79f420174e7d00a2e0baa3",
+          "nonce": 9059,
+          "difficulty": 4
+        },
+        "previous_hash": "8fdee11c2a1fbfedb54170c8b347e5d07f867c92b44ee56f38e6170c468d591d",
+        "hash": "4dd5add20e31b6aba60ab130a865f2d4375422c74d93eb1c9918c88a88998b6e"
+      },
+      {
+        "index": 2,
+        "timestamp": "2026-01-17T20:34:15.400238",
+        "action": "DIRS_VALIDATED",
+        "data": {
+          "valid": true,
+          "missing_count": 0
+        },
+        "previous_hash": "4dd5add20e31b6aba60ab130a865f2d4375422c74d93eb1c9918c88a88998b6e",
+        "hash": "00473d05c44132aa1ebd99049f7d57cfe4df3f40b6fd08d8d3b724a9151b1ba6"
+      },
+      {
+        "index": 3,
+        "timestamp": "2026-01-17T20:34:35.813261",
+        "action": "FILES_VALIDATED",
+        "data": {
+          "found": 14,
+          "missing": 0,
+          "files": [
+            "BFD_V22.02.parquet",
+            "BFD_Star_Schema_V22.02.parquet",
+            "CF_BFD_V22.02.parquet",
+            "CF_Star_Schema_V22.02.parquet",
+            "CF_Sample_10K.parquet",
+            "studios_json",
+            "countries_json",
+            "platforms_json",
+            "decay_json",
+            "schema_v22",
+            "worker_js",
+            "wrangler_toml",
+            "deployment_md",
+            "readme_md"
+          ]
+        },
+        "previous_hash": "00473d05c44132aa1ebd99049f7d57cfe4df3f40b6fd08d8d3b724a9151b1ba6",
+        "hash": "550d89ffcc2e35e6ca8378866bf6ece8485bc43447db3aba1397d1c3a1a6096b"
+      },
+      {
+        "index": 4,
+        "timestamp": "2026-01-17T20:35:04.681605",
+        "action": "DATA_CONSISTENCY",
+        "data": {
+          "all_match": true,
+          "comparisons": [
+            "BFD_V22.02",
+            "Star_Schema_V22.02"
+          ]
+        },
+        "previous_hash": "550d89ffcc2e35e6ca8378866bf6ece8485bc43447db3aba1397d1c3a1a6096b",
+        "hash": "4425ec8c3d6f06a64724cfef162110bf8ed11c30ce4dff55fab7e68657c334da"
+      },
+      {
+        "index": 5,
+        "timestamp": "2026-01-17T20:35:19.265010",
+        "action": "CLOUDFLARE_HASH",
+        "data": {
+          "directory": "C:\\Users\\RoyT6\\Downloads\\Cloudflare",
+          "hash": "2d83662dee9a5550c543e75335c762e3fc2d8614876691a5a0600d74e4c9e66b"
+        },
+        "previous_hash": "4425ec8c3d6f06a64724cfef162110bf8ed11c30ce4dff55fab7e68657c334da",
+        "hash": "d7b9b83d55432619a6f0d4c20fbd45bbe874cbee98a2b6be4cd9a6b1701282f5"
+      }
+    ]
+  },
+  "status": "PASS"
+}
